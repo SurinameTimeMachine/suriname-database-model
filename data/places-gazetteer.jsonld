@@ -56964,95 +56964,6 @@
       ]
     },
     {
-      "@id": "https://data.surinametijdmachine.org/place/stm-06211",
-      "@type": [
-        "E25_Human-Made_Feature"
-      ],
-      "id": "stm-06211",
-      "type": "plantation",
-      "prefLabel": "Bersaba",
-      "altLabels": [],
-      "broader": "stm-00010",
-      "description": "Plantation from Surinaamse Almanakken (no QGIS geometry)",
-      "location": {
-        "lat": null,
-        "lng": null,
-        "wkt": null,
-        "crs": "EPSG:4326"
-      },
-      "sources": [
-        "almanakken"
-      ],
-      "externalLinks": [
-        {
-          "authority": "wikidata",
-          "identifier": "Q33093648",
-          "matchType": "closeMatch"
-        }
-      ],
-      "fid": null,
-      "psurIds": [],
-      "district": "Divisie Para",
-      "locationDescription": "Coropina Kreek",
-      "locationDescriptionOriginal": "Coropina-kreek, {",
-      "placeType": null,
-      "modifiedBy": null,
-      "modifiedAt": null,
-      "almanakkenObservations": [
-        {
-          "recordId": "1860-86-87-30",
-          "source": "almanakken",
-          "sourceVersion": "v2",
-          "qid": "Q33093648",
-          "year": 1860,
-          "page": "86-87",
-          "locationOriginal": "Coropina-kreek, {",
-          "locationStandardized": "Coropina Kreek",
-          "riverOrRoad": "Para",
-          "plantationOriginal": "Berseba",
-          "plantationStandardized": "Bersaba",
-          "function": "kerk",
-          "additionalInfo": "Zendelingspost met kerk der Moravische broeders, waarvoor de grond door de eigenaars van plantage La Prosperité in eigendom is afgestaan.",
-          "population": {
-            "privateMaleUnfreeResidents": 1,
-            "totalResidents": 1
-          },
-          "rawManagement": {
-            "directors": "J. Glöckler (Zendel.)",
-            "owners": "Ev. Broedergemeente.",
-            "administratorsInSuriname": "H. Clemens."
-          }
-        },
-        {
-          "recordId": "1861-70-71-72",
-          "source": "almanakken",
-          "sourceVersion": "v2",
-          "qid": "Q33093648",
-          "year": 1861,
-          "page": "70-71",
-          "littera": "B",
-          "districtOrDivision": "Divisie Para",
-          "locationOriginal": "Coropinakreek",
-          "locationStandardized": "Coropina Kreek",
-          "riverOrRoad": "Para",
-          "plantationOriginal": "Bersaba",
-          "plantationStandardized": "Bersaba",
-          "function": "kerk",
-          "additionalInfo": "Zendelingspost met kerk der Moravische broeders, waarvoor de grond door de eigenaars van Plantage La Prosperité in eigendom is afgestaan.",
-          "population": {
-            "privateMaleUnfreeResidents": 1,
-            "freeResidents": 3,
-            "totalResidents": 1
-          },
-          "rawManagement": {
-            "directors": "J. Glöcker (Zendel.)",
-            "owners": "Evangelische Broedergemeente.",
-            "administratorsInSuriname": "H. Clemens."
-          }
-        }
-      ]
-    },
-    {
       "@id": "https://data.surinametijdmachine.org/place/stm-02143",
       "@type": [
         "E25_Human-Made_Feature"
@@ -899045,6 +898956,159 @@
         "layer": "locatiepunten1885",
         "featureIndex": 1436
       }
+    },
+    {
+      "@id": "stm:place/stm-06211",
+      "@type": "E25_Human-Made_Feature",
+      "id": "stm-06211",
+      "type": "religious-site",
+      "broader": "stm-00010",
+      "description": "Mission post of the Evangelische Broedergemeente on land ceded by plantation La Prosperité (stm-02101) (Almanakken 1860). Present-day village Bersaba. Coordinates from OpenStreetMap node 1564084070 (location of the present village; exact site of the 19th-century post not verified)",
+      "location": {
+        "lat": 5.50827,
+        "lng": null,
+        "wkt": null,
+        "crs": "EPSG:4326"
+      },
+      "sources": [
+        "almanakken",
+        "historic-map-90"
+      ],
+      "externalLinks": [
+        {
+          "authority": "wikidata",
+          "identifier": "Q33093648",
+          "matchType": "closeMatch"
+        },
+        {
+          "authority": "_custom",
+          "identifier": "https://www.openstreetmap.org/node/1564084070",
+          "matchType": "closeMatch"
+        }
+      ],
+      "fid": null,
+      "psurIds": [],
+      "district": "Divisie Para",
+      "locationDescription": "Coropina Kreek",
+      "locationDescriptionOriginal": "Coropina-kreek, {",
+      "placeType": "school",
+      "modifiedBy": "Thunnisvanoort",
+      "modifiedAt": "2026-12-11",
+      "almanakkenObservations": [
+        {
+          "recordId": "1860-86-87-30",
+          "source": "almanakken",
+          "sourceVersion": "v2",
+          "qid": "Q33093648",
+          "year": 1860,
+          "page": "86-87",
+          "locationOriginal": "Coropina-kreek, {",
+          "locationStandardized": "Coropina Kreek",
+          "riverOrRoad": "Para",
+          "plantationOriginal": "Berseba",
+          "plantationStandardized": "Bersaba",
+          "function": "kerk",
+          "additionalInfo": "Zendelingspost met kerk der Moravische broeders, waarvoor de grond door de eigenaars van plantage La Prosperité in eigendom is afgestaan.",
+          "population": {
+            "privateMaleUnfreeResidents": 1,
+            "totalResidents": 1
+          },
+          "rawManagement": {
+            "directors": "J. Glöckler (Zendel.)",
+            "owners": "Ev. Broedergemeente.",
+            "administratorsInSuriname": "H. Clemens."
+          }
+        },
+        {
+          "recordId": "1861-70-71-72",
+          "source": "almanakken",
+          "sourceVersion": "v2",
+          "qid": "Q33093648",
+          "year": 1861,
+          "page": "70-71",
+          "littera": "B",
+          "districtOrDivision": "Divisie Para",
+          "locationOriginal": "Coropinakreek",
+          "locationStandardized": "Coropina Kreek",
+          "riverOrRoad": "Para",
+          "plantationOriginal": "Bersaba",
+          "plantationStandardized": "Bersaba",
+          "function": "kerk",
+          "additionalInfo": "Zendelingspost met kerk der Moravische broeders, waarvoor de grond door de eigenaars van Plantage La Prosperité in eigendom is afgestaan.",
+          "population": {
+            "privateMaleUnfreeResidents": 1,
+            "freeResidents": 3,
+            "totalResidents": 1
+          },
+          "rawManagement": {
+            "directors": "J. Glöcker (Zendel.)",
+            "owners": "Evangelische Broedergemeente.",
+            "administratorsInSuriname": "H. Clemens."
+          }
+        }
+      ],
+      "names": [
+        {
+          "text": "Bersaba",
+          "language": "nl",
+          "type": "official",
+          "isPreferred": true
+        },
+        {
+          "text": "Berseba",
+          "language": "nl",
+          "type": "variant",
+          "isPreferred": false,
+          "source": "almanakken",
+          "sourceYear": 1818
+        }
+      ],
+      "districtAssertions": [
+        {
+          "id": "district-assertion-1",
+          "districtId": "stm-00010",
+          "districtLabel": "Divisie Para",
+          "source": "almanakken",
+          "certainty": "certain",
+          "note": null,
+          "isCurrent": true
+        }
+      ],
+      "productAssertions": [
+        {
+          "id": "product-assertion-1796980593623",
+          "value": "kerk",
+          "source": "almanakken",
+          "startYear": 1860,
+          "note": null
+        },
+        {
+          "id": "product-assertion-1796980629958",
+          "value": "school",
+          "source": "historic-map-90",
+          "startYear": 1928,
+          "note": null
+        }
+      ],
+      "locationAssertions": [
+        {
+          "id": "location-assertion-1",
+          "standardized": "Coropina Kreek",
+          "original": "Coropina-kreek, {",
+          "source": "almanakken",
+          "note": null
+        }
+      ],
+      "statusAssertions": [],
+      "diklandRefs": [
+        {
+          "folderPath": "erfgoed - geschiedenis\\Para kreek\\plantages",
+          "driveUrl": "https://drive.google.com/file/d/0B88mZFitv8emU1l5NFYtbkZIZjg/view?usp=sharing&resourcekey=0-eNpJPrmkGDYjmHCLgnsENg",
+          "author": "Philip Dikland",
+          "year": null,
+          "notes": null
+        }
+      ]
     }
   ]
 }
