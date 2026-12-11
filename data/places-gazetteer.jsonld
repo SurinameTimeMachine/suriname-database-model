@@ -898961,12 +898961,12 @@
       "@id": "stm:place/stm-06211",
       "@type": "E25_Human-Made_Feature",
       "id": "stm-06211",
-      "type": "mission-post",
+      "type": "religious-site",
       "broader": "stm-00010",
       "description": "Mission post of the Evangelische Broedergemeente on land ceded by plantation La Prosperité (stm-02101) (Almanakken 1860). Present-day village Bersaba. Coordinates from OpenStreetMap node 1564084070 (location of the present village; exact site of the 19th-century post not verified)",
       "location": {
         "lat": 5.50827,
-        "lng": null,
+        "lng": -55.21151,
         "wkt": null,
         "crs": "EPSG:4326"
       },
