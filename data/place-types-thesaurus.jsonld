@@ -1799,6 +1799,49 @@
       "closeMatch": [
         "http://www.wikidata.org/entity/Q105889895"
       ]
+    },
+    {
+      "@id": "stm:vocabulary/place-type/mission-post",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "typeId": "mission-post",
+      "prefLabel": {
+        "en": "Mission post",
+        "nl": "Zendings- of missiepost"
+      },
+      "inScheme": "stm:vocabulary/place-type",
+      "broader": "stm:vocabulary/place-type/religious-site",
+      "crmClass": "E25_Human-Made_Feature",
+      "crmBadge": "E25",
+      "color": "#f959f4",
+      "sortOrder": 99,
+      "created": "2026-12-11",
+      "modified": "2026-12-11",
+      "altLabel": {
+        "nl": [
+          "missiepost",
+          "zendelingspost",
+          "zendingsstation",
+          "missiestatie",
+          "zendingsstatie",
+          "zendingspost",
+          "missiepost"
+        ],
+        "en": [
+          "mission station",
+          "missionary post"
+        ]
+      },
+      "definition": {
+        "en": "A site established by a (protestant) Christian missionary organization as a base for evangelization among a local population, typically comprising a church or prayer house, dwellings for missionaries and often a school; in Suriname often founded on or next to plantation land, and in some cases the nucleus of a later village.",
+        "nl": "Een terrein dat door een christelijke zendings- of missieorganisatie is ingericht als basis voor bekering onder een lokale bevolking, doorgaans met een kerk of gebedshuis, woningen voor zendelingen en vaak een school; in Suriname vaak gesticht op of naast plantagegrond, en soms de kern van een later dorp."
+      },
+      "editorialNote": {
+        "en": "Colonial data bias: missions were part of the colonial order; sources describe the target populations from the missionaries' perspective (e.g. 'heidenen', 'slaven-gemeente'). Protestant usage is 'zending/zendingspost', Roman Catholic usage 'missie/missiepost'; both fall under this concept, and the denomination is recorded via the organization (e.g. Evangelische Broedergemeente). When a post develops into a village, keep the same place record: change the structural type to settlement and record mission post as a dated function.",
+        "nl": "Koloniaal vooroordeel: zending en missie maakten deel uit van de koloniale orde; bronnen beschrijven de doelgroepen vanuit het perspectief van de zendelingen (bv. 'heidenen', 'slaven-gemeente'). Protestants spraakgebruik is 'zending/zendingspost', rooms-katholiek 'missie/missiepost'; beide vallen onder dit concept, het kerkgenootschap wordt vastgelegd via de organisatie (bv. Evangelische Broedergemeente). Groeit een post uit tot dorp, houd dan hetzelfde plaatsrecord aan: wijzig het structurele type in nederzetting en leg zendingspost vast als gedateerde functie."
+      }
     }
   ]
 }
