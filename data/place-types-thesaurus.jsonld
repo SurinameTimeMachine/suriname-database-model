@@ -1759,6 +1759,46 @@
       "related": [
         "stm:vocabulary/place-type/quarry"
       ]
+    },
+    {
+      "@id": "stm:vocabulary/place-type/religious-site",
+      "@type": [
+        "skos:Concept",
+        "crm:E55_Type"
+      ],
+      "typeId": "religious-site",
+      "prefLabel": {
+        "en": "religious site",
+        "nl": "religieuze locatie"
+      },
+      "inScheme": "stm:vocabulary/place-type",
+      "broader": "stm:vocabulary/place-type/human-made",
+      "crmClass": "E25_Human-Made_Feature",
+      "crmBadge": "E25",
+      "color": "#9762f0",
+      "sortOrder": 99,
+      "created": "2026-12-11",
+      "modified": "2026-12-11",
+      "altLabel": {
+        "nl": [
+          "religieus terrein",
+          "religieuze plaats"
+        ]
+      },
+      "definition": {
+        "en": "A site or complex whose primary purpose is religious, missionary or ritual activity, and which comprises more than a single building (for example land, a church, school, dwellings or a burial ground).",
+        "nl": "Een terrein of complex met een overwegend religieuze, missionaire of rituele bestemming, dat meer omvat dan één gebouw (bijvoorbeeld grond, kerk, school, woningen of begraafplaats)."
+      },
+      "editorialNote": {
+        "en": "Use for the site as a whole. A single place of worship is typed as church (under building). Denomination (e.g. Moravian, Roman Catholic, Jewish, Hindu, Muslim) is not a place type; record it through the operating organization.",
+        "nl": "Gebruik voor het terrein als geheel. Een afzonderlijk gebedshuis krijgt het type kerk (onder gebouw). Het kerkgenootschap (bv. EBG, rooms-katholiek, joods, hindoeïstisch, islamitisch) is geen plaatstype; leg dat vast via de beherende organisatie."
+      },
+      "related": [
+        "stm:vocabulary/place-type/church"
+      ],
+      "closeMatch": [
+        "http://www.wikidata.org/entity/Q105889895"
+      ]
     }
   ]
 }
